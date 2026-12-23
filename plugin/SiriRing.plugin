@@ -1,0 +1,18 @@
+#!name = AppleFlow · Apple 智能与中文 Siri 分流
+
+[General]
+real-ip = guzzoni.apple.com, *.guzzoni.apple.com, *.siri.apple.com
+
+[Rule]
+# 1. 中文 Siri 与普通话来电筛选直连
+DOMAIN-SUFFIX, guzzoni.apple.com, DIRECT
+DOMAIN-SUFFIX, siri.apple.com, DIRECT
+
+# 2. Apple Intelligence PCC 隐私云计算与区域准入（Loon 插件规则通过 PROXY 自动关联插件页所选策略组）
+DOMAIN, api-siri-prod.apple.com, PROXY
+DOMAIN-SUFFIX, gspe1-ssl.ls.apple.com
+DOMAIN-SUFFIX, apple-relay.apple.com, PROXY
+DOMAIN-SUFFIX, apple-relay.cloudflare.com, PROXY
+DOMAIN-SUFFIX, apple-relay.fastly-edge.com, PROXY
+DOMAIN-SUFFIX, apple-relay.akamaized.net, PROXY
+DOMAIN-SUFFIX, issuer.apple.com, PROXY
