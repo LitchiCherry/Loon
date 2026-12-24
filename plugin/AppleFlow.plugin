@@ -1,7 +1,6 @@
 #!name = AppleFlow · Apple 智能与中文 Siri 分流
 
 [General]
-skip-proxy = guzzoni.apple.com
 real-ip = guzzoni.apple.com, *.guzzoni.apple.com, *.siri.apple.com, dejavu.apple.com, sequoia.apple.com, *.smoot.apple.com, *.push.apple.com
 
 [Rule]
